@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Belajar Kelas X</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header id="beranda">
+        <h1>Web Repositori Hasil Belajar Kelas X</h1>
+        <p>Integrasi Materi Pengelolaan Sampah</p>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="#beranda">Beranda</a>
+        <a href="#upload">Upload Karya</a>
+        <a href="#daftar">Hasil Belajar</a>
+        <a href="#tentang">Tentang</a>
+    </nav>
+
+    <!-- FORM UPLOAD -->
+    <h2 id="upload">Upload Hasil Belajar</h2>
+
+    <div class="form">
+        <form>
+            <label>Nama Murid:</label>
+            <input type="text" placeholder="Masukkan nama lengkap">
+
+            <label>Kelas:</label>
+            <input type="text" placeholder="Contoh: X PPLG 1">
+
+            <label>Mata Pelajaran:</label>
+            <select>
+                <option>-- Pilih Mata Pelajaran --</option>
+                <option>Bahasa Indonesia</option>
+                <option>Matematika</option>
+                <option>Bahasa Inggris</option>
+                <option>PIPAS</option>
+                <option>PABP</option>
+                <option>PP (Pancasila)</option>
+                <option>PJOK</option>
+                <option>Informatika</option>
+                <option>KKA</option>
+            </select>
+
+            <label>Judul Tugas / Ringkasan Materi:</label>
+            <input type="text" placeholder="Judul tugas terkait pengelolaan sampah">
+
+            <label>Hasil Pemahaman / Catatan Belajar:</label>
+            <textarea class="catatan" placeholder="Tuliskan pemahaman kamu tentang materi ini..."></textarea>
+
+            <label>Unggah Berkas/Foto Hasil Karya:</label>
+            <input type="file" accept="image/*,.pdf,.doc,.docx">
+
+            <button type="submit">Simpan & Display Karya</button>
+        </form>
+    </div>
+
+    <!-- DAFTAR HASIL BELAJAR -->
+    <h2 id="daftar">Daftar Hasil Belajar Siswa</h2>
+
+    <div class="daftar">
+
+        <div class="hasil">
+            <span class="mapel">PIPAS</span>
+            <h3>Analisis Dampak Sampah Plastik terhadap Lingkungan</h3>
+            <small>Oleh: Ahmad Rian | Kelas: X PPLG 1</small>
+            <p>Pengelolaan sampah daur ulang dapat mengurangi limbah di TPS sebesar 30%. Sampah anorganik seperti botol bekas diolah menjadi kerajinan.</p>
+        </div>
+
+        <div class="hasil">
+            <span class="mapel sejarah">Sejarah</span>
+            <h3>Sejarah Penanganan Sampah dari Masa ke Masa</h3>
+            <small>Oleh: Siti Rahma | Kelas: X PPLG 2</small>
+            <p>Studi mengenai bagaimana masyarakat zaman dahulu memanfaatkan sampah organik sebagai pupuk alami sebelum maraknya penggunaan kantong plastik.</p>
+        </div>
+
+        <div class="hasil">
+            <span class="mapel pabp">PABP</span>
+            <h3>Tinjauan Etika dan Kebersihan Lingkungan dalam Pandangan Agama</h3>
+            <small>Oleh: Budi Santoso | Kelas: X PPLG 1</small>
+            <p>Kebersihan sebagian dari iman. Mengelola sampah rumah tangga dengan baik adalah bentuk tanggung jawab moral terhadap sesama manusia dan alam.</p>
+        </div>
+
+    </div>
+
+    <!-- TENTANG -->
+    <section id="tentang" class="tentang">
+        <h2>Tentang Website</h2>
+        <p>
+            Web Repositori Hasil Belajar dari Kelompok 11 Rombel PPLG X-2
+            Anggota Kelompok :
+            Raiyya Azzalea Reva, Rafa Azka Nugraha, Perabu Lingga Maulana 
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Web Repositori Hasil Belajar Kelas X</p>
+    </footer>
+
+</body>
+</html>

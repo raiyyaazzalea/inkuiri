@@ -1,0 +1,293 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #fffdf5,
+        #fff2ae,
+        #fffaf0
+    );
+    color: #750704;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(
+        120deg,
+        #750704,
+        #cc4933,
+        #f8a257
+    );
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    border-radius: 0 0 30px 30px;
+    box-shadow: 0 5px 18px rgba(117, 7, 4, 0.15);
+}
+
+header h1 {
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+header p {
+    font-size: 16px;
+    color: #fff2ae;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 20px;
+    background: #fffdf5;
+    border-bottom: 1px solid #f8dca5;
+    box-shadow: 0 4px 12px rgba(117, 7, 4, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #750704;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #cc4933;
+    color: white;
+}
+
+/* JUDUL */
+body > h2 {
+    width: 80%;
+    margin: 30px auto 20px;
+    color: #750704;
+    font-size: 26px;
+    border-bottom: 3px solid #f8a257;
+    padding-bottom: 10px;
+}
+
+/* FORM DAN DAFTAR */
+.form, .daftar {
+    width: 80%;
+    margin: auto;
+    padding: 28px;
+    background: rgba(255, 253, 245, 0.95);
+    border: 1px solid #f4dcae;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(117, 7, 4, 0.08);
+}
+
+/* LABEL */
+label {
+    display: block;
+    margin: 14px 0 7px;
+    font-weight: bold;
+    font-size: 16px;
+    color: #750704;
+}
+
+/* INPUT */
+input, select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 12px;
+    border: 1px solid #e9c98d;
+    border-radius: 10px;
+    background: #fffefa;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #750704;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #cc4933;
+    box-shadow: 0 0 0 3px rgba(204, 73, 51, 0.12);
+}
+
+/* CATATAN */
+.catatan {
+    width: 100%;
+    height: 90px;
+    padding: 13px;
+    margin-bottom: 12px;
+    border: 1px solid #e9c98d;
+    border-radius: 10px;
+    background: #fffefa;
+    font-family: monospace;
+    font-size: 13px;
+    resize: vertical;
+}
+
+/* TOMBOL */
+button {
+    padding: 13px 30px;
+    margin-top: 8px;
+    background: #cc4933;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(117, 7, 4, 0.15);
+}
+
+button:hover {
+    background: #750704;
+    transform: translateY(-2px);
+}
+
+/* DAFTAR HASIL BELAJAR */
+.daftar {
+    margin-bottom: 40px;
+    background: #fffdf5;
+}
+
+/* KARTU HASIL */
+.hasil {
+    padding: 22px;
+    margin-bottom: 18px;
+    border: 1px solid #f1d9a8;
+    border-radius: 18px;
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #fff8e5
+    );
+    box-shadow: 0 4px 12px rgba(117, 7, 4, 0.07);
+    transition: 0.3s;
+}
+
+.hasil:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 16px rgba(117, 7, 4, 0.13);
+}
+
+/* LABEL MATA PELAJARAN */
+.mapel {
+    display: inline-block;
+    padding: 7px 16px;
+    margin-bottom: 12px;
+    background: #750704;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+.sejarah {
+    background: #cc4933;
+}
+
+.pabp {
+    background: #f8a257;
+    color: #750704;
+}
+
+/* JUDUL HASIL */
+.hasil h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+    color: #750704;
+}
+
+.hasil small {
+    display: block;
+    color: #a16c4d;
+    margin-bottom: 12px;
+}
+
+/* DESKRIPSI */
+.hasil p {
+    padding: 14px;
+    background: #fff2ae;
+    border: 1px solid #f5d98d;
+    border-radius: 12px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #5c2417;
+}
+
+/* TENTANG */
+.tentang {
+    width: 80%;
+    margin: 30px auto;
+    padding: 28px;
+    background: linear-gradient(
+        135deg,
+        #fffdf5,
+        #fff2ae
+    );
+    border: 1px solid #f1d9a8;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(117, 7, 4, 0.08);
+}
+
+.tentang h2 {
+    color: #750704;
+    margin-bottom: 15px;
+}
+
+.tentang p {
+    color: #5c2417;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+    background: #750704;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    border-radius: 25px 25px 0 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .navbar {
+        gap: 3px;
+        padding: 10px 5px;
+        flex-wrap: wrap;
+    }
+
+    .navbar a {
+        font-size: 12px;
+        padding: 9px 10px;
+    }
+
+    .form, .daftar, .tentang {
+        width: 90%;
+        padding: 18px;
+    }
+
+    body > h2 {
+        width: 90%;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+}
